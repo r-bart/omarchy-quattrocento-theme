@@ -67,7 +67,7 @@ The chromatics, and what each one is:
 
 | Key | Value | Pigment |
 |-----|-------|---------|
-| `red` | `#e4795d` | vermilion |
+| `red` | `#e87a70` | vermilion |
 | `orange` | `#d4883c` | burnt ochre |
 | `yellow` | `#d5b634` | orpiment |
 | `green` | `#74a880` | verdigris |
@@ -90,7 +90,7 @@ WCAG relative luminance, against both surfaces a theme renders text on.
 | `foreground` | 11.38 | 10.12 |
 | `bright_foreground` | 13.82 | 12.29 |
 | `accent` | 6.83 | 6.08 |
-| `red` | 5.56 | 4.94 |
+| `red` | 5.76 | 5.12 |
 | `yellow` | 8.17 | 7.27 |
 | `green` | 5.91 | 5.26 |
 | `cyan` | 5.92 | 5.27 |

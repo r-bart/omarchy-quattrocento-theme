@@ -28,7 +28,7 @@ hyprland_active_border   = "rgba(cfa05eee) rgba(6b4a2cee) 45deg"
 hyprland_inactive_border = "rgba(352718aa)"
 
 # Named colours, each one a real Renaissance pigment
-red                      = "#e4795d"  # vermilion
+red                      = "#e87a70"  # vermilion
 orange                   = "#d4883c"  # burnt ochre
 yellow                   = "#d5b634"  # orpiment
 green                    = "#74a880"  # verdigris
