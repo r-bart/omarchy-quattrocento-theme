@@ -1,4 +1,4 @@
-# Quattrocento Dusk
+# Quattrocento
 
 Quattrocento is a tribute to the moment Omarchy has caught.
 
@@ -15,22 +15,19 @@ both.
 And one thing seems safe to say. If there were a da Vinci now, he would be
 building on Omarchy.
 
-Quattrocento Dusk is the dark version of
-[Quattrocento](https://github.com/r-bart/omarchy-quattrocento-theme).
-
-![Quattrocento Dusk](palette-check.png)
+![Quattrocento](palette-check.png)
 
 *Mock-up, not a screenshot — see [PREVIEW.md](PREVIEW.md).*
 
-It is not the light theme with the ramp flipped. The two palettes take their
-accent from different objects on the same table. Quattrocento takes sanguine,
-the red chalk. Dusk takes the ink: worn brass, which is where gold leaf ends up
+It is not a light theme with the ramp flipped. The two palettes take their
+accent from different objects on the same table. Light takes sanguine, the red
+chalk. This one takes the ink: worn brass, which is where gold leaf ends up
 after five hundred years on a page.
 
-That is also how the wallpapers are built. The light ones lay iron gall over
-parchment in `multiply`, the way ink soaks into paper. These lay brass over
-dark vellum in `screen`, the way light comes off metal. Same drawing, same
-vector geometry, opposite physics.
+That is also how the wallpapers are built. The daylight page lays iron gall
+over parchment in `multiply`, the way ink soaks in. The night page lays brass
+over rag paper stained dark in `screen`, the way light comes back off metal.
+Same drawing, same vector geometry, opposite physics.
 
 The technique has a name. **Chrysography** is gold lettering laid on parchment
 tinted dark, reserved for manuscripts someone wanted to be extravagant about.
@@ -41,12 +38,12 @@ against a dark ground instead of darkened against a light one.
 ## Install
 
 ```bash
-omarchy theme install https://github.com/r-bart/omarchy-quattrocento-dusk-theme.git
-omarchy theme set quattrocento-dusk
+omarchy theme install https://github.com/r-bart/omarchy-quattrocento-theme.git
+omarchy theme set quattrocento
 ```
 
-Or use *Install > Style > Theme* in the Omarchy menu, then pick **Quattrocento
-Dusk** under *Style > Theme* (`Super + Ctrl + Shift + Space`).
+Or use *Install > Style > Theme* in the Omarchy menu, then pick **Quattrocento**
+under *Style > Theme* (`Super + Ctrl + Shift + Space`).
 
 Requires Omarchy 4. The palette uses the semantic key set, which does not exist
 in 2.x.
@@ -141,7 +138,7 @@ with a hand-stroke treatment, and every study is computed — the polyhedra from
 their vertex coordinates, the module explosion from the glyph's own
 fifteen-unit grid.
 
-Add your own in `~/.config/omarchy/backgrounds/quattrocento-dusk/`.
+Add your own in `~/.config/omarchy/backgrounds/quattrocento/`.
 
 ## Window metrics
 
@@ -156,7 +153,7 @@ The same two wallpapers, opposite palette over them.
 
 | Theme | |
 |-------|--|
-| [Quattrocento](https://github.com/r-bart/omarchy-quattrocento-theme) | Parchment ground, sanguine accent. The same page in daylight. |
+| [Quattrocento Light](https://github.com/r-bart/omarchy-quattrocento-light-theme) | Parchment ground, sanguine accent. The same page in daylight. |
 
 ## License
 
