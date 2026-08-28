@@ -19,6 +19,10 @@ building on Omarchy.
 
 *Mock-up, not a screenshot — see [PREVIEW.md](PREVIEW.md).*
 
+And the real thing, on a running desktop:
+
+![The desktop](preview.png)
+
 It is not a light theme with the ramp flipped. The two palettes take their
 accent from different objects on the same table. Light takes sanguine, the red
 chalk. This one takes the ink: worn brass, which is where gold leaf ends up
@@ -124,6 +128,12 @@ both open on the daylight page.
 |------|-------|
 | `1-codex.jpg` **(default)** | The page in daylight: iron gall and sanguine on parchment, graded so a soft vignette warms the centre. |
 | `2-codex-dusk.jpg` | The same page at the other end of the day: worn brass on rag paper stained dark with age. Same vectors, same composition, different hour and different ink. |
+
+### The wallpapers
+
+![Codex](backgrounds/1-codex.jpg)
+
+![Codex Dusk](backgrounds/2-codex-dusk.jpg)
 
 Both are 2912×1632, JPEG at quality 95 with no chroma subsampling, built with
 `cjpeg -quality 95 -sample 1x1 -optimize`. Full chroma matters more here than
