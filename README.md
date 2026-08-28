@@ -1,22 +1,20 @@
 # Quattrocento Dusk
 
-The workshop, not the page.
+Quattrocento Dusk is the same tribute, at the hour most of this actually gets
+built.
 
-[Quattrocento](https://github.com/r-bart/omarchy-quattrocento-theme) is the
-sheet: iron gall and red chalk on parchment, in daylight. This is where that
-sheet was made — a walnut board under a single candle, the gold still bright
-where the flame reaches and sinking into the grain where it does not.
+It looks like a neo-Renaissance from here. Every technology we have, generative
+AI now among them, has turned into something closer to an API that plugs
+straight into the imagination — open to creators of every kind, not only to the
+people who can build the tooling themselves.
 
-The pairing is not a light theme with the ramp flipped. The two palettes take
-their accent from different objects on the same table. Quattrocento takes
-sanguine, the red chalk in the draughtsman's hand. Dusk takes the ink: worn
-brass, the colour gold leaf goes once it has been on a page for five hundred
-years.
+The name points at Leonardo da Vinci, born 1452, dead 1519: the Quattrocento
+almost end to end, and a few years past it. What he left still marks the outer
+edge of how much ground one curious person can cover in a lifetime. Much of it
+was set down after dark, by lamp, once the day's commissions were finished.
 
-That is also literally how its wallpapers are built. The light ones lay iron
-gall over parchment in `multiply`, the way ink soaks into paper. These lay
-brass over dark vellum in `screen`, the way light comes back off metal. Same
-drawing, same vector geometry, opposite physics.
+If there were a da Vinci now, he would be building on Omarchy. Probably at this
+hour.
 
 ![Quattrocento Dusk](palette-check.png)
 
