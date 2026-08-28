@@ -120,24 +120,15 @@ instead of pinning a snapshot.
 
 ## Backgrounds
 
-Four, cycled with `Super + Ctrl + Space`. The same four ship with
-Quattrocento; only the order differs.
-
-The default here is the **daylight** page, not a night one. That is
-deliberate. A walnut panel sitting on bright parchment is the strongest look
-in the set — the terminal reads as an object put down on the page rather than
-a window cut into a dark field, and the drawing stays legible around it
-instead of competing with the UI for the same few stops of brightness. The
-brass pages are still here, second and third.
+Two, cycled with `Super + Ctrl + Space`. The same two ship with [Quattrocento](https://github.com/r-bart/omarchy-quattrocento-theme);
+both open on the daylight page.
 
 | File | Scene |
 |------|-------|
-| `1-codex.jpg` **(default)** | The daylight page, graded. Dark panels land on it like instruments on a desk. |
-| `2-vigil.jpg` | Brass on dark vellum. Even illumination, no hot spot under the bar. |
-| `3-taper.jpg` | The same, on a warmer and redder skin. |
-| `4-folio.jpg` | The daylight page, flat — no vignette, no warming. |
+| `1-codex.jpg` **(default)** | The page in daylight: iron gall and sanguine on parchment, graded so a soft vignette warms the centre. |
+| `2-quire.jpg` | The night page: worn brass on rag paper stained dark with age. |
 
-All 2912×1632, JPEG at quality 95 with no chroma subsampling, built with
+Both are 2912×1632, JPEG at quality 95 with no chroma subsampling, built with
 `cjpeg -quality 95 -sample 1x1 -optimize`. Full chroma matters more here than
 on the light pair: brass on brown is a warm stroke on a warm ground, and 4:2:0
 erases exactly that edge.
@@ -161,7 +152,7 @@ directory; the only thing a theme sends the compositor is
 
 ## The rest of the set
 
-The same four wallpapers, opposite palette over them.
+The same two wallpapers, opposite palette over them.
 
 | Theme | |
 |-------|--|
