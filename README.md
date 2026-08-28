@@ -71,8 +71,8 @@ The chromatics, and what each one is:
 | `orange` | `#d4883c` | burnt ochre |
 | `yellow` | `#d5b634` | orpiment |
 | `green` | `#74a880` | verdigris |
-| `cyan` | `#5aa8b0` | blue verditer |
-| `blue` | `#7d97d6` | ultramarine, ground lapis |
+| `cyan` | `#74a3a7` | blue verditer |
+| `blue` | `#8b9cc4` | indigo |
 | `magenta` | `#cd7f9b` | madder lake |
 | `brown` | `#b58c5e` | raw umber |
 
@@ -93,8 +93,8 @@ WCAG relative luminance, against both surfaces a theme renders text on.
 | `red` | 5.76 | 5.12 |
 | `yellow` | 8.17 | 7.27 |
 | `green` | 5.91 | 5.26 |
-| `cyan` | 5.92 | 5.27 |
-| `blue` | 5.62 | 5.00 |
+| `cyan` | 5.83 | 5.18 |
+| `blue` | 5.91 | 5.26 |
 | `magenta` | 5.49 | 4.88 |
 | `muted` | 3.25 | 2.90 |
 
