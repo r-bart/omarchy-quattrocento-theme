@@ -110,15 +110,22 @@ instead of pinning a snapshot.
 
 ## Backgrounds
 
-Four, cycled with `Super + Ctrl + Space`. The same four ship with Quattrocento;
-only the order differs, so each theme opens on the pair that matches it.
+Four, cycled with `Super + Ctrl + Space`. The same four ship with
+Quattrocento; only the order differs.
+
+The default here is the **daylight** page, not a night one. That is
+deliberate. A walnut panel sitting on bright parchment is the strongest look
+in the set — the terminal reads as an object put down on the page rather than
+a window cut into a dark field, and the drawing stays legible around it
+instead of competing with the UI for the same few stops of brightness. The
+brass pages are still here, second and third.
 
 | File | Scene |
 |------|-------|
-| `1-vigil.jpg` **(default)** | Brass on dark vellum, one candle at the upper left. The lit corner falls off across the sheet; windows in the centre land on deep walnut. |
-| `2-taper.jpg` | The same page on a warmer, redder skin. Less falloff, more even. |
-| `3-codex.jpg` | The daylight page, graded. |
-| `4-folio.jpg` | The daylight page, flat. |
+| `1-codex.jpg` **(default)** | The daylight page, graded. Dark panels land on it like instruments on a desk. |
+| `2-vigil.jpg` | Brass on dark vellum. Even illumination, no hot spot under the bar. |
+| `3-taper.jpg` | The same, on a warmer and redder skin. |
+| `4-folio.jpg` | The daylight page, flat — no vignette, no warming. |
 
 All 2912×1632, JPEG at quality 95 with no chroma subsampling, built with
 `cjpeg -quality 95 -sample 1x1 -optimize`. Full chroma matters more here than
