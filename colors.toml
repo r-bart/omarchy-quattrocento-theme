@@ -25,7 +25,7 @@ bright_foreground        = "#f7ecd2"
 
 # Window borders. Brass into raw umber — the gold and the board beneath it.
 hyprland_active_border   = "rgba(cfa05eee) rgba(6b4a2cee) 45deg"
-hyprland_inactive_border = "rgba(352718aa)"
+hyprland_inactive_border = "rgba(4a3822dd)"
 
 # Named colours, each one a real Renaissance pigment
 red                      = "#e87a70"  # vermilion
