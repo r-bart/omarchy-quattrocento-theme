@@ -1,24 +1,36 @@
 # Quattrocento Dusk
 
-Quattrocento Dusk is the same tribute, at the hour most of this actually gets
-built.
+Quattrocento is a tribute to the moment Omarchy has caught.
 
-It looks like a neo-Renaissance from here. Every technology we have, generative
-AI now among them, has turned into something closer to an API that plugs
-straight into the imagination — open to creators of every kind, not only to the
-people who can build the tooling themselves.
+Every technology we have, with generative AI as the cherry on top, has turned
+our machines into an API wired straight into the imagination, shortening the
+distance between an idea and the thing itself more than at any point in
+history. A neo-Renaissance, in other words.
 
-The name points at Leonardo da Vinci, born 1452, dead 1519: the Quattrocento
-almost end to end, and a few years past it. What he left still marks the outer
-edge of how much ground one curious person can cover in a lifetime. Much of it
-was set down after dark, by lamp, once the day's commissions were finished.
+The name is a homage to two things at once: the Omarchy version this was built
+on, *quattro*, and the centuries Leonardo da Vinci lived across, 1452 to 1519.
+A decisive person in a decisive period, for humanity and for civilisation
+both.
 
-If there were a da Vinci now, he would be building on Omarchy. Probably at this
-hour.
+And one thing seems safe to say. If there were a da Vinci now, he would be
+building on Omarchy.
+
+Quattrocento Dusk is the dark version of
+[Quattrocento](https://github.com/r-bart/omarchy-quattrocento-theme).
 
 ![Quattrocento Dusk](palette-check.png)
 
 *Mock-up, not a screenshot — see [PREVIEW.md](PREVIEW.md).*
+
+It is not the light theme with the ramp flipped. The two palettes take their
+accent from different objects on the same table. Quattrocento takes sanguine,
+the red chalk. Dusk takes the ink: worn brass, which is where gold leaf ends up
+after five hundred years on a page.
+
+That is also how the wallpapers are built. The light ones lay iron gall over
+parchment in `multiply`, the way ink soaks into paper. These lay brass over
+dark vellum in `screen`, the way light comes off metal. Same drawing, same
+vector geometry, opposite physics.
 
 The technique has a name. **Chrysography** is gold lettering laid on parchment
 tinted dark, reserved for manuscripts someone wanted to be extravagant about.
