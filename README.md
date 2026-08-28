@@ -123,7 +123,7 @@ both open on the daylight page.
 | File | Scene |
 |------|-------|
 | `1-codex.jpg` **(default)** | The page in daylight: iron gall and sanguine on parchment, graded so a soft vignette warms the centre. |
-| `2-bistre.jpg` | The night page: worn brass on rag paper stained dark with age. Bistre is the soot brown it is the colour of, and the pigment that named it. |
+| `2-codex-dusk.jpg` | The same page at the other end of the day: worn brass on rag paper stained dark with age. Same vectors, same composition, different hour and different ink. |
 
 Both are 2912×1632, JPEG at quality 95 with no chroma subsampling, built with
 `cjpeg -quality 95 -sample 1x1 -optimize`. Full chroma matters more here than
