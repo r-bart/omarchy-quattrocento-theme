@@ -1,0 +1,46 @@
+# Quattrocento Dusk — the workshop, not the page
+# Walnut ground, sand text, worn brass signal. The light theme takes its
+# accent from the red chalk on the page; this one takes it from the ink.
+# Chrysography: gold laid on vellum tinted dark, the way a luxury codex
+# was made. Every chromatic is still a pigment a workshop could grind in 1500.
+
+mode                     = "dark"
+
+# Signal, selection and the de-emphasised ramp
+accent                   = "#cfa05e"
+selection                = "#4a3822"
+muted                    = "#7d6e4e"
+
+# Ground, from the deepest surface up to the elevated one
+background               = "#2a1e14"
+dark_background          = "#221810"
+darker_background        = "#1a1209"
+lighter_background       = "#352718"
+
+# Text, from de-emphasised up to the cursor
+foreground               = "#e6d7b2"
+dark_foreground          = "#97865f"
+light_foreground         = "#c8b68d"
+bright_foreground        = "#f7ecd2"
+
+# Window borders. Brass into raw umber — the gold and the board beneath it.
+hyprland_active_border   = "rgba(cfa05eee) rgba(6b4a2cee) 45deg"
+hyprland_inactive_border = "rgba(352718aa)"
+
+# Named colours, each one a real Renaissance pigment
+red                      = "#e4795d"  # vermilion
+orange                   = "#d4883c"  # burnt ochre
+yellow                   = "#d5b634"  # orpiment
+green                    = "#74a880"  # verdigris
+cyan                     = "#5aa8b0"  # blue verditer
+blue                     = "#7d97d6"  # ultramarine, ground lapis
+magenta                  = "#cd7f9b"  # madder lake
+brown                    = "#b58c5e"  # raw umber
+
+# Bright variants. Lighter, not darker — this ground is dark.
+bright_red               = "#ee8f74"
+bright_yellow            = "#e3c95c"
+bright_green             = "#8bbd96"
+bright_cyan              = "#74bec5"
+bright_blue              = "#96abe2"
+bright_magenta           = "#d99bb1"
